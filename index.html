@@ -112,7 +112,7 @@
                 element.source_data.birthplace.lon,
               ])
                 .addTo(map)
-                .bindPopup("University of Edinburgh");
+                .bindPopup(str(element.name.forename) + " " + (element.name.forename));
             }
           });
 
